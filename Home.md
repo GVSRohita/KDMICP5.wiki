@@ -2,7 +2,7 @@
 ### Rohita Goparaju - Class id: 7
 
 ## Introduction
-The in-class assignment # 5 focuses on the approaches involving changing and transforming the text data along with developing a word2vec model using a spark program.
+The in-class assignment5 focuses on the approaches involving changing and transforming the text data along with developing a word2vec model using a spark program.
 
 ## Objectives:
 The in class pogramming involves the following tasks to be accomplished.
@@ -52,7 +52,7 @@ Input 5:
 
 
 ## TF-IDF:
-Term Frequency - Inverse Document Frequency, a weighting factorr used in the information retrieval process identifying the importance of a word associated to a document in a collection of corpus.
+Term Frequency - Inverse Document Frequency, a weighting factor used in the information retrieval process identifying the importance of a word associated to a document in a collection of corpus.
 
 ## Word2Vec:
 Word2Vec is a word embedding process involving a 2-layered neural network used to build a vector space to project the words sharing common contexts in a common space.
