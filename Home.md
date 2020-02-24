@@ -19,15 +19,36 @@ The data set used has been obtained through extraction of abstracts of 5 differe
 
 Input 1:
 
+<img width="1080" alt="Capture" src="https://user-images.githubusercontent.com/22124420/75176292-7f407e80-56f9-11ea-914f-b0d49c15c95e.PNG">
+
 Input 2:
+
+<img width="1080" alt="2" src="https://user-images.githubusercontent.com/22124420/75176284-7ea7e800-56f9-11ea-9737-e181d7df6084.PNG">
 
 Input 3:
 
+<img width="1080" alt="3" src="https://user-images.githubusercontent.com/22124420/75176286-7ea7e800-56f9-11ea-9753-279f8f0101c5.PNG">
+
 Input 4:
+
+<img width="1080" alt="4" src="https://user-images.githubusercontent.com/22124420/75176288-7f407e80-56f9-11ea-8d5c-bfd69a4490af.PNG">
 
 Input 5:
 
+<img width="1080" alt="5" src="https://user-images.githubusercontent.com/22124420/75176290-7f407e80-56f9-11ea-827e-52c40766b20f.PNG">
+
 ## Outputs:
+
+****N-gram****
+<img width="608" alt="output4" src="https://user-images.githubusercontent.com/22124420/75176282-7e0f5180-56f9-11ea-93d6-812ea13d68e7.PNG">
+
+**TF_IDF:**
+<img width="548" alt="output1" src="https://user-images.githubusercontent.com/22124420/75176294-7fd91500-56f9-11ea-99e4-2fd7d0a340a7.PNG">
+
+**Word2Vec**
+<img width="370" alt="output2" src="https://user-images.githubusercontent.com/22124420/75176297-7fd91500-56f9-11ea-8d69-aadf792dc99f.PNG">
+
+<img width="715" alt="output3" src="https://user-images.githubusercontent.com/22124420/75176299-8071ab80-56f9-11ea-9c52-aec4ade82ae1.PNG">
 
 
 ## TF-IDF:
